@@ -4,8 +4,7 @@ import { ShoppingCart, Loader2 } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { useAuth } from '../context/AuthContext';
 
-const DEMO_EMAIL = 'rubinanaz787@gmail.com';
-const DEMO_PASSWORD = 'redrose098';
+
 
 function getAuthErrorMessage(code) {
   const messages = {
@@ -22,8 +21,8 @@ function getAuthErrorMessage(code) {
 export default function LoginPage() {
   const navigate = useNavigate();
   const { login } = useAuth();
-  const [email, setEmail] = useState(DEMO_EMAIL);
-  const [password, setPassword] = useState(DEMO_PASSWORD);
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const [errors, setErrors] = useState({});
 
